@@ -28,11 +28,11 @@
 ```yaml
 ┌──────────────────────────────────────────────┐
 │  Name       :  Ahmad Dika Styansah           │
-│  University :  Universitas Diponegoro (UNDIP) │
-│  Major      :  Computer Engineering           │
-│  Focus      :  Networking & Cloud             │
+│  University :  Universitas Diponegoro (UNDIP)│
+│  Major      :  Computer Engineering          │
+│  Focus      :  Networking & Cloud            │
 │  Location   :  Indonesia 🇮🇩                  │
-│  Status     :  Open to Opportunities 🚀       │
+│  Status     :  Open to Opportunities 🚀     │
 └──────────────────────────────────────────────┘
 ```
 
